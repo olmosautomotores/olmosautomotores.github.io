@@ -184,7 +184,7 @@
       "carroceria": "SUV",
       "precio": 20000,
       "moneda": "USD",
-      "estado": "disponible",
+      "estado": "vendido",
       "fecha": "2026-10-10",
       "destacados": [
         "Pantalla con CarPlay",
@@ -227,7 +227,8 @@
           "Motor 3.0 turbodiésel",
           "Tracción 4x4 con reductora"
         ]
-      }
+      },
+      "fecha_venta": "2026-12-04"
     },
     {
       "id": "toyota-corolla-seg-2018",
@@ -397,6 +398,58 @@
         "fuente/kangoo/11.jpg"
       ],
       "fecha_venta": "2026-11-21"
+    },
+    {
+      "id": "toyota-sw4-diamond-2024",
+      "marca": "Toyota",
+      "modelo": "SW4",
+      "version": "Diamond 2.8 TDI",
+      "anio": 2024,
+      "km": 55000,
+      "motor": "2.8 TDI",
+      "combustible": "Diésel",
+      "caja": "Automática",
+      "carroceria": "SUV",
+      "precio": 89990000,
+      "moneda": "ARS",
+      "estado": "vendido",
+      "fecha": "2026-09-01",
+      "descripcion": "",
+      "portada_pos": "center 100%",
+      "fotos_origen": [
+        "entrada/2026-12-04/sw4diamond-1.jpg",
+        "entrada/2026-12-04/sw4diamond-2.jpg",
+        "entrada/2026-12-04/sw4diamond-3.jpg",
+        "entrada/2026-12-04/sw4diamond-4.jpg",
+        "entrada/2026-12-04/sw4diamond-5.jpg",
+        "entrada/2026-12-04/sw4diamond-6.jpg"
+      ]
+    },
+    {
+      "id": "volkswagen-amarok-comfortline-2018",
+      "marca": "Volkswagen",
+      "modelo": "Amarok",
+      "version": "Comfortline 2.0 TDI",
+      "anio": 2018,
+      "km": 123500,
+      "motor": "2.0 TDI",
+      "combustible": "Diésel",
+      "caja": "Automática",
+      "carroceria": "Pick-up",
+      "precio": 35900000,
+      "moneda": "ARS",
+      "estado": "vendido",
+      "fecha": "2026-09-01",
+      "descripcion": "",
+      "fotos_origen": [
+        "entrada/2026-12-04/amarok-3.jpg",
+        "entrada/2026-12-04/amarok-1.jpg",
+        "entrada/2026-12-04/amarok-2.jpg",
+        "entrada/2026-12-04/amarok-4.jpg",
+        "entrada/2026-12-04/amarok-5.jpg",
+        "entrada/2026-12-04/amarok-6.jpg",
+        "entrada/2026-12-04/amarok-7.jpg"
+      ]
     }
   ],
   "entregas": [

@@ -55,6 +55,15 @@ Ver en local: `.venv/bin/python -m http.server 8767 --bind 127.0.0.1` → http:/
   antes de entregas): tarjetas chicas en GRIS con sello "Vendido", sin precio. Orden: `fecha_venta` (poner la fecha al dar de baja).
 - 2026-11-10: vendida la Ford EcoSport XLT Plus 2012. El usuario va a mandar fotos de la entrega a la clienta → sumar a `entregas`.
 
+## REGLA: posts nuevos de Instagram → página (pedido 2026-12-04)
+- Todo auto que el usuario publique en IG @olmos.automotores se carga también en la página (datos del texto + precio de la placa
+  de la 2.ª foto si no está en el texto). Al empezar a trabajar en este proyecto, revisar si hay posts de autos nuevos que no estén
+  en autos.json y cargarlos. Si el post dice VENDIDO → cargarlo como vendido.
+- Fotos de IG: `tools/recibir_fotos.py entrada/<fecha>` + navegar a http://127.0.0.1:8898/save?d=... desde la pestaña de Instagram
+  (API interna `/api/v1/media/<id>/info/`, id = shortcode en base64 → número). Comparar repetidas con `md5 -r`.
+- Vendidos: el usuario pidió SIN descripción (`descripcion: ""`). 2026-12-04: vendidas SW4 SRV 2007 negra, SW4 Diamond 2024
+  y Amarok Comfortline 2018 (estas dos se cargaron directo como vendidas, desde posts del 2026-09-01).
+
 ## Ingresos
 - 2026-11-18: Renault Kangoo Furgón 1.6 2017, 201.000 km, manual, $12.900.000 (datos del post IG Df5lU5gGLII; el precio está en la
   placa de la 2.ª foto del carrusel, no en el texto). Fotos SIN logos mandadas por el usuario → `fuente/kangoo/` (1500×2000).
