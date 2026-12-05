@@ -61,6 +61,7 @@ Ver en local: `.venv/bin/python -m http.server 8767 --bind 127.0.0.1` → http:/
   en autos.json y cargarlos. Si el post dice VENDIDO → cargarlo como vendido.
 - Fotos de IG: `tools/recibir_fotos.py entrada/<fecha>` + navegar a http://127.0.0.1:8898/save?d=... desde la pestaña de Instagram
   (API interna `/api/v1/media/<id>/info/`, id = shortcode en base64 → número). Comparar repetidas con `md5 -r`.
+- Tarea programada diaria (10 h): `olmos-instagram-a-pagina` (~/.claude/scheduled-tasks/) revisa IG y carga/publica solo. Solo LEE Instagram.
 - Vendidos: el usuario pidió SIN descripción (`descripcion: ""`). 2026-12-04: vendidas SW4 SRV 2007 negra, SW4 Diamond 2024
   y Amarok Comfortline 2018 (estas dos se cargaron directo como vendidas, desde posts del 2026-09-01).
 
