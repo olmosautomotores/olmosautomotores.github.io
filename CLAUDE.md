@@ -65,6 +65,15 @@ Ver en local: `.venv/bin/python -m http.server 8767 --bind 127.0.0.1` → http:/
 - Vendidos: el usuario pidió SIN descripción (`descripcion: ""`). 2026-12-04: vendidas SW4 SRV 2007 negra, SW4 Diamond 2024
   y Amarok Comfortline 2018 (estas dos se cargaron directo como vendidas, desde posts del 2026-09-01).
 
+## Entregas (rehecho 2026-12-04, pedido del usuario)
+- Fila de TARJETAS como la de vendidos, pero en color: solo fotos donde se ve al CLIENTE al lado del auto. Recorte 4:5
+  (`recorte_y`, por defecto 0.29, saca el texto de la historia); al tocar se ve la historia completa.
+- Fuentes: destacada ENTREGAS! de IG (highlight 18391317577206156; se baja recorriendo la historia con ArrowRight en el navegador
+  interno, la API reels_media da error 500) → `fuente/entregas-ig/hl-XX.jpg`; Logan de `fuente/entregas/4.png`.
+- Fotos de entregas sin persona (Cronos, Corolla, 308, Corsa, Gol, Vento, 147, Mondial, Kangoo, EcoSport sola) NO van.
+- 2026-12-04: cargados como vendidos (desde sus posts de IG, sin descripción): Vento GLI 2016, Fiat 147 1996, Corsa 1.6 3P 2008 blanco,
+  Gol Trend MSI 2017, Mondial Max RT 110cc 2025 (moto, carrocería "Moto").
+
 ## Ingresos
 - 2026-11-18: Renault Kangoo Furgón 1.6 2017, 201.000 km, manual, $12.900.000 (datos del post IG Df5lU5gGLII; el precio está en la
   placa de la 2.ª foto del carrusel, no en el texto). Fotos SIN logos mandadas por el usuario → `fuente/kangoo/` (1500×2000).

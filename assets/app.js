@@ -71,7 +71,7 @@
   $$('.fm [required]').forEach(el=>{const clr=()=>el.closest('.f').classList.remove('err');el.addEventListener('input',clr);el.addEventListener('change',clr)});
 
   /* ---------- Entregas (visor) ---------- */
-  const ents=$$('.ent-row button');
+  const ents=$$('.ent-card');
   if(ents.length){
     const lb=$('.lb'), im=$('img',lb), ct=$('.counter',lb); let k=0;
     const show=n=>{k=(n+ents.length)%ents.length;im.src=ents[k].dataset.full;im.alt=ents[k].getAttribute('aria-label');ct.textContent=`${k+1} / ${ents.length}`};
@@ -97,7 +97,7 @@
 
   /* ---------- Animaciones al bajar ---------- */
   // Solo se animan los elementos que están más abajo de la pantalla inicial; lo visible al cargar aparece directo.
-  const rv=$$('.sec-head,.card,.svc-card,.sell,.fm:not([hidden]),.tabs,.ent-row,.contact-main,.ci,.eq-g,.equip h2');
+  const rv=$$('.sec-head,.card,.svc-card,.sell,.fm:not([hidden]),.tabs,.ent-card,.contact-main,.ci,.eq-g,.equip h2');
   const pending=new Set();
   const reveal=t=>{if(!pending.has(t))return;pending.delete(t);t.classList.add('in');setTimeout(()=>{t.classList.remove('rv','in');t.style.transitionDelay=''},1300)};
   const check=()=>{const lim=innerHeight*0.94;pending.forEach(t=>{if(t.getBoundingClientRect().top<lim)reveal(t)})};

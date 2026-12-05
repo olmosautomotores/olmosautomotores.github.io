@@ -450,56 +450,154 @@
         "entrada/2026-12-04/amarok-6.jpg",
         "entrada/2026-12-04/amarok-7.jpg"
       ]
+    },
+    {
+      "id": "volkswagen-vento-gli-2016",
+      "marca": "Volkswagen",
+      "modelo": "Vento",
+      "version": "GLI 2.0",
+      "anio": 2016,
+      "km": 127000,
+      "motor": "2.0",
+      "combustible": "Nafta",
+      "caja": "Manual",
+      "carroceria": "Sedán",
+      "precio": 24000,
+      "moneda": "USD",
+      "estado": "vendido",
+      "fecha": "2026-08-21",
+      "descripcion": "",
+      "portada_pos": "center 100%",
+      "fotos_origen": [
+        "entrada/2026-12-04/vento-1.jpg",
+        "entrada/2026-12-04/vento-2.jpg",
+        "entrada/2026-12-04/vento-3.jpg",
+        "entrada/2026-12-04/vento-4.jpg",
+        "entrada/2026-12-04/vento-5.jpg"
+      ]
+    },
+    {
+      "id": "fiat-147-1996",
+      "marca": "Fiat",
+      "modelo": "147",
+      "version": "",
+      "anio": 1996,
+      "km": 105000,
+      "carroceria": "Hatchback",
+      "precio": 3900000,
+      "moneda": "ARS",
+      "estado": "vendido",
+      "fecha": "2026-08-21",
+      "descripcion": "",
+      "portada_pos": "center 100%",
+      "fotos_origen": [
+        "entrada/2026-12-04/fiat147-1.jpg",
+        "entrada/2026-12-04/fiat147-2.jpg",
+        "entrada/2026-12-04/fiat147-3.jpg",
+        "entrada/2026-12-04/fiat147-4.jpg",
+        "entrada/2026-12-04/fiat147-5.jpg"
+      ]
+    },
+    {
+      "id": "chevrolet-corsa-2008",
+      "marca": "Chevrolet",
+      "modelo": "Corsa",
+      "version": "1.6 3P",
+      "anio": 2008,
+      "km": 155000,
+      "motor": "1.6",
+      "carroceria": "Hatchback",
+      "color": "Blanco",
+      "precio": 6900000,
+      "moneda": "ARS",
+      "estado": "vendido",
+      "fecha": "2026-08-21",
+      "descripcion": "",
+      "fotos_origen": [
+        "entrada/2026-12-04/corsa-3.jpg",
+        "entrada/2026-12-04/corsa-1.jpg",
+        "entrada/2026-12-04/corsa-2.jpg",
+        "entrada/2026-12-04/corsa-4.jpg",
+        "entrada/2026-12-04/corsa-5.jpg"
+      ]
+    },
+    {
+      "id": "volkswagen-gol-trend-2017",
+      "marca": "Volkswagen",
+      "modelo": "Gol Trend",
+      "version": "MSI 1.6",
+      "anio": 2017,
+      "km": 114000,
+      "motor": "1.6 MSI",
+      "combustible": "Nafta / GNC",
+      "caja": "Manual",
+      "carroceria": "Hatchback",
+      "precio": 13900000,
+      "moneda": "ARS",
+      "estado": "vendido",
+      "fecha": "2026-08-25",
+      "descripcion": "",
+      "fotos_origen": [
+        "entrada/2026-12-04/goltrend-4.jpg",
+        "entrada/2026-12-04/goltrend-1.jpg",
+        "entrada/2026-12-04/goltrend-2.jpg",
+        "entrada/2026-12-04/goltrend-3.jpg",
+        "entrada/2026-12-04/goltrend-5.jpg",
+        "entrada/2026-12-04/goltrend-6.jpg",
+        "entrada/2026-12-04/goltrend-7.jpg"
+      ]
+    },
+    {
+      "id": "mondial-max-rt-110-2025",
+      "marca": "Mondial",
+      "modelo": "Max RT",
+      "version": "110cc",
+      "anio": 2025,
+      "km": 1100,
+      "carroceria": "Moto",
+      "precio": 1100000,
+      "moneda": "ARS",
+      "estado": "vendido",
+      "fecha": "2026-08-25",
+      "descripcion": "",
+      "fotos_origen": [
+        "entrada/2026-12-04/mondial-5.jpg",
+        "entrada/2026-12-04/mondial-1.jpg",
+        "entrada/2026-12-04/mondial-2.jpg",
+        "entrada/2026-12-04/mondial-3.jpg",
+        "entrada/2026-12-04/mondial-4.jpg",
+        "entrada/2026-12-04/mondial-6.jpg"
+      ]
     }
   ],
   "entregas": [
     {
+      "auto": "Suzuki Fun",
+      "foto": "fuente/entregas-ig/hl-18.jpg"
+    },
+    {
+      "auto": "Ford EcoSport",
+      "foto": "fuente/entregas-ig/hl-11.jpg"
+    },
+    {
       "auto": "Fiat Palio",
-      "foto": "fuente/entregas/1.png"
+      "foto": "fuente/entregas-ig/hl-08.jpg"
     },
     {
       "auto": "Suzuki Swift",
-      "foto": "fuente/entregas/2.png"
+      "foto": "fuente/entregas-ig/hl-05.jpg"
+    },
+    {
+      "auto": "Volkswagen Voyage",
+      "foto": "fuente/entregas-ig/hl-04.jpg"
     },
     {
       "auto": "Toyota Etios",
-      "foto": "fuente/entregas/3.png"
+      "foto": "fuente/entregas-ig/hl-02.jpg"
     },
     {
       "auto": "Renault Logan",
       "foto": "fuente/entregas/4.png"
-    },
-    {
-      "auto": "Ford EcoSport",
-      "foto": "fuente/entregas/5.png"
-    },
-    {
-      "auto": "Volkswagen Voyage",
-      "foto": "fuente/entregas/6.png"
-    },
-    {
-      "auto": "Volkswagen Amarok",
-      "foto": "fuente/entregas/7.png"
-    },
-    {
-      "auto": "Chevrolet Corsa Classic",
-      "foto": "fuente/entregas/8.png"
-    },
-    {
-      "auto": "Fiat Cronos",
-      "foto": "fuente/entregas/9.png"
-    },
-    {
-      "auto": "Toyota Corolla",
-      "foto": "fuente/entregas/10.png"
-    },
-    {
-      "auto": "Peugeot 308",
-      "foto": "fuente/entregas/11.png"
-    },
-    {
-      "auto": "Ford EcoSport",
-      "foto": "fuente/entregas/12.png"
     }
   ]
 }

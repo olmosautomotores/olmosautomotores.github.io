@@ -387,3 +387,16 @@ a.ci:hover{border-color:#3a3a42}
 .sold-tag{font-family:var(--head);font-stretch:110%;font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:.06em;font-size:16px;color:var(--dim)}
 @media (max-width:980px){.sold-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:720px){.sold-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card.is-sold .specs{display:none}.card.is-sold h3{font-size:16px}.stamp{font-size:15px;padding:5px 12px}.card.is-sold .go{display:none}.vend{padding:16px 0 32px}}
+
+/* ---------- Entregas en tarjetas (fotos de clientes) ---------- */
+.ent-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ent-card{display:flex;flex-direction:column;padding:0;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s cubic-bezier(.2,.7,.2,1),border-color .25s}
+.ent-card:hover{transform:translateY(-3px);border-color:#3a3a42}
+.ent-card .ph{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--bg-2)}
+.ent-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ent-card:hover img{transform:scale(1.04)}
+.ent-bd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 16px}
+.ent-bd b{font-family:var(--head);font-stretch:108%;font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ent-bd small{flex:none;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--grad);color:#fff}
+@media (max-width:980px){.ent-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){.ent-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ent-bd{padding:10px 12px;flex-direction:column;align-items:flex-start;gap:6px}.ent-bd b{font-size:14px;max-width:100%}}

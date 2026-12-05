@@ -13,7 +13,7 @@ from PIL import Image, ImageOps
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FOTOS = os.path.join(ROOT, "fotos")
 SIZES = {"": 1080, "m": 720, "t": 220}  # carpeta -> ancho
-VER = "18"
+VER = "19"
 
 e = html.escape
 
@@ -300,9 +300,12 @@ def hero_media(visibles):
 
 
 def procesar_entregas(data):
+    """Entregas: foto del cliente con su auto. t/ = recorte 4:5 (sin el texto de la historia), raíz = foto completa."""
     dst = os.path.join(ROOT, "entregas")
     lista = data.get("entregas") or []
-    if os.path.isdir(dst) and len([f for f in os.listdir(dst) if f.endswith(".jpg")]) == len(lista):
+    firma = json.dumps(lista, sort_keys=True)
+    marca = os.path.join(dst, ".firma")
+    if os.path.exists(marca) and open(marca).read() == firma:
         return
     if os.path.isdir(dst):
         shutil.rmtree(dst)
@@ -310,9 +313,14 @@ def procesar_entregas(data):
     for n, x in enumerate(lista, 1):
         p = x["foto"] if os.path.isabs(x["foto"]) else os.path.join(ROOT, x["foto"])
         im = ImageOps.exif_transpose(Image.open(p)).convert("RGB")
-        for sub, w in (("", 810), ("t", 300)):
-            r = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
-            r.save(os.path.join(dst, sub, f"{n}.jpg"), "JPEG", quality=76, optimize=True, progressive=True)
+        im.resize((810, round(im.height * 810 / im.width)), Image.LANCZOS).save(
+            os.path.join(dst, f"{n}.jpg"), "JPEG", quality=78, optimize=True, progressive=True)
+        w, h = im.size
+        alto = min(h, int(w * 1.25))
+        y = min(int(h * x.get("recorte_y", 0.29)), h - alto)
+        im.crop((0, y, w, y + alto)).resize((720, 900), Image.LANCZOS).save(
+            os.path.join(dst, "t", f"{n}.jpg"), "JPEG", quality=80, optimize=True, progressive=True)
+    open(marca, "w").write(firma)
     print(f"  entregas: {len(lista)}")
 
 
@@ -320,12 +328,16 @@ def seccion_entregas(data):
     lista = data.get("entregas") or []
     if not lista:
         return ""
+    import hashlib
+    v = hashlib.md5(json.dumps(lista, sort_keys=True).encode()).hexdigest()[:8]
     items = "".join(
-        f'<li><button type="button" data-i="{i - 1}" data-full="entregas/{i}.jpg" aria-label="Entrega: {e(x["auto"])}"><img src="entregas/t/{i}.jpg" alt="Entrega de un {e(x["auto"])}" loading="lazy" width="300" height="533"></button><span>{e(x["auto"])}</span></li>'
+        f'<button type="button" class="ent-card" data-full="entregas/{i}.jpg?v={v}" aria-label="Ver entrega: {e(x["auto"])}">'
+        f'<span class="ph"><img src="entregas/t/{i}.jpg?v={v}" alt="Cliente con su {e(x["auto"])}" loading="lazy" width="720" height="900"></span>'
+        f'<span class="ent-bd"><b>{e(x["auto"])}</b><small>Entregado</small></span></button>'
         for i, x in enumerate(lista, 1))
     return f"""<section class="sec ents" id="entregas"><div class="wrap">
   <div class="sec-head"><div><span class="eyebrow">Entregas</span><h2>Ya tienen el suyo</h2></div><span class="count">{e(data["negocio"].get("entregas_texto") or f"{len(lista)} autos entregados")}</span></div>
-  <ul class="ent-row">{items}</ul>
+  <div class="grid ent-grid">{items}</div>
 </div></section>
 <div class="lb" role="dialog" aria-label="Entregas"><img alt=""><button class="x" type="button" aria-label="Cerrar">{ic('x')}</button><button class="arrow prev" type="button" aria-label="Anterior">{ic('l')}</button><button class="arrow next" type="button" aria-label="Siguiente">{ic('r')}</button><span class="counter"></span></div>"""
 
