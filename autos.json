@@ -11,6 +11,33 @@
   },
   "autos": [
     {
+      "id": "chevrolet-corsa-wagon-lt-2009",
+      "marca": "Chevrolet",
+      "modelo": "Corsa Wagon",
+      "version": "LT 1.4",
+      "anio": 2009,
+      "km": 192000,
+      "motor": "1.4",
+      "caja": "Manual",
+      "carroceria": "Rural",
+      "color": "Gris",
+      "precio": 7000000,
+      "moneda": "ARS",
+      "estado": "disponible",
+      "fecha": "2026-12-13",
+      "descripcion": "Rural amplia, ideal para la familia o el trabajo.",
+      "fotos_origen": [
+        "fotos/chevrolet-corsa-wagon-lt-2009/1.jpg",
+        "fotos/chevrolet-corsa-wagon-lt-2009/2.jpg",
+        "fotos/chevrolet-corsa-wagon-lt-2009/3.jpg",
+        "fotos/chevrolet-corsa-wagon-lt-2009/4.jpg",
+        "fotos/chevrolet-corsa-wagon-lt-2009/5.jpg",
+        "fotos/chevrolet-corsa-wagon-lt-2009/6.jpg",
+        "fotos/chevrolet-corsa-wagon-lt-2009/7.jpg",
+        "fotos/chevrolet-corsa-wagon-lt-2009/8.jpg"
+      ]
+    },
+    {
       "id": "ford-fiesta-kinetic-2017",
       "marca": "Ford",
       "modelo": "Fiesta",
