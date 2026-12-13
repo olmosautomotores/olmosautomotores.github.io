@@ -79,7 +79,7 @@ Ver en local: `.venv/bin/python -m http.server 8767 --bind 127.0.0.1` → http:/
   placa de la 2.ª foto del carrusel, no en el texto). Fotos SIN logos mandadas por el usuario → `fuente/kangoo/` (1500×2000).
   2026-11-21: VENDIDA la Kangoo.
   Preferir siempre las fotos sin logos que mande el usuario antes que las de Instagram.
-- 2026-12-13: Chevrolet Corsa Wagon LT 1.4 2009, 192.000 km, manual, $7.000.000, gris (carrocería "Rural", nueva), nafta. Equipamiento confirmado por el usuario: aire, dirección asistida, levantavidrios eléctricos, cierre centralizado. Cargado desde el celular
+- 2026-12-13: Chevrolet Corsa Wagon LT 1.4 2009, 192.000 km, manual, $7.000.000, gris (carrocería "Rural", nueva), nafta. Equipamiento confirmado por el usuario: aire, dirección asistida, levantavidrios eléctricos, cierre centralizado, antinieblas y barras de techo. Cargado desde el celular
   (canal de contenidos), con las 8 fotos limpias que mandó el usuario. `fotos_origen` apunta a `fotos/<id>/N.jpg` (ya procesadas,
   1080px) porque los originales no están en esta compu: no correr `build.py fotos <id>` con este auto (borraría las fotos).
 
