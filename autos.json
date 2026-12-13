@@ -18,6 +18,7 @@
       "anio": 2009,
       "km": 192000,
       "motor": "1.4",
+      "combustible": "Nafta",
       "caja": "Manual",
       "carroceria": "Rural",
       "color": "Gris",
@@ -35,7 +36,15 @@
         "fotos/chevrolet-corsa-wagon-lt-2009/6.jpg",
         "fotos/chevrolet-corsa-wagon-lt-2009/7.jpg",
         "fotos/chevrolet-corsa-wagon-lt-2009/8.jpg"
-      ]
+      ],
+      "equipamiento": {
+        "Confort": [
+          "Aire acondicionado",
+          "Dirección asistida",
+          "Levantavidrios eléctricos",
+          "Cierre centralizado"
+        ]
+      }
     },
     {
       "id": "ford-fiesta-kinetic-2017",
