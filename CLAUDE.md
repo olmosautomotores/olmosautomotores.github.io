@@ -88,6 +88,9 @@ Ver en local: `.venv/bin/python -m http.server 8767 --bind 127.0.0.1` → http:/
 - Entregas `#entregas`: tira horizontal chica con visor. `autos.json` → `entregas` = [{auto, foto}]; fotos originales en `fuente/entregas/`
   (copiadas de `~/Desktop/OLMOS AUTOMOTORES/DESTACADAS CONTENIDO/ENTREGAS - VENTAS`, 6.png a 17.png). Se procesan a `entregas/` (810px) y `entregas/t/`.
   Si cambia la cantidad, el build las regenera. Para sumar una: agregarla al final de la lista.
+- 2026-12-17: entrega de la Renault Kangoo (comprador + Tuca) agregada PRIMERA en `entregas`. Su foto original está en el repo en
+  `entregas-origen/renault-kangoo-2017.jpg` (sin EXIF) para que el build funcione en cualquier compu. Las entregas nuevas que lleguen
+  desde el celular van ahí también.
 
 ## Cargar un auto nuevo
 1. Fotos: copiarlas a `_ig/` (o usar rutas absolutas) y ponerlas en `fotos_origen` (portada primero: una foto limpia de 3/4 frente).

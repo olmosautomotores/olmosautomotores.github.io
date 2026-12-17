@@ -613,6 +613,10 @@
   ],
   "entregas": [
     {
+      "auto": "Renault Kangoo",
+      "foto": "entregas-origen/renault-kangoo-2017.jpg"
+    },
+    {
       "auto": "Suzuki Fun",
       "foto": "fuente/entregas-ig/hl-18.jpg"
     },
