@@ -24,8 +24,9 @@
       "color": "Gris",
       "precio": 7000000,
       "moneda": "ARS",
-      "estado": "disponible",
+      "estado": "vendido",
       "fecha": "2026-12-13",
+      "fecha_venta": "2026-12-15",
       "descripcion": "Rural amplia, ideal para la familia o el trabajo.",
       "fotos_origen": [
         "fotos/chevrolet-corsa-wagon-lt-2009/1.jpg",
